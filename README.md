@@ -53,10 +53,6 @@ def query_model(model, system_prompt, user_prompt):
 **SVG Download**: Save your creations as high-quality, scalable vector graphics for use in other projects.
 
 
-## How to Run
-To run this application visit: [Asemic Artist on Hugging Face Spaces](https://huggingface.co/spaces/jpark8215/AsemicArtist)
-
-
 ## Tech Stack
 Language: Python
 
